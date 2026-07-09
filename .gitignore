@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.csv
+*.yml
+*.sql
+.idea/
+venv/
+env/
+.env
